@@ -1,0 +1,11 @@
+{
+  "name": "caramel/fortify",
+  "version": "0.1.0",
+  "description": "Headless authentication backend for Caramel — C++ port of Laravel Fortify",
+  "require": {
+    "caramel/framework": "^0.1"
+  },
+  "providers": ["caramel::fortify::FortifyServiceProvider"],
+  "config": "config.hpp",
+  "migrations": []
+}
